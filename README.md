@@ -1,21 +1,60 @@
-# Project Skills
+# Decoupled Application Tracking System (ATS)
 
-This repository outlines the specialized skill sets for Laravel and React production development.
+This is a modern, decoupled ATS built with **Laravel 11** and **React 18+**.
 
-## Laravel Specialist Skills
+## Tech Stack
+- **Backend**: Laravel 11 (REST API), PostgreSQL, Laravel Sanctum (Auth)
+- **Frontend**: React (Vite), Tailwind CSS, Zustand (State Management)
+- **Infrastructure**: Docker, AWS S3 (Resume Storage)
 
-*   **Advanced Eloquent ORM**: Mastery of polymorphic relationships, custom query scopes, and advanced eager/lazy loading optimizations to prevent N+1 issues.
-*   **Service Container & Service Providers**: Deep understanding of dependency injection, binding interfaces to implementations, and managing the application lifecycle.
-*   **Queues & Background Processing**: Implementation of robust background jobs using Redis or SQS, job middleware, rate limiting, and handling failed jobs.
-*   **Test-Driven Development (TDD)**: Writing comprehensive unit and feature tests using PHPUnit or Pest, utilizing mocking and factory patterns.
-*   **Security & Authorization**: Advanced usage of Middleware, Gates, and Policies for granular access control; secure API authentication using Laravel Sanctum or Passport.
-*   **Performance Tuning**: Database indexing strategies, caching (Redis/Memcached), and Laravel Octane for high-performance applications.
+## Project Documentation
+Detailed project lifecycle, architecture, and sprint plans can be found in [FPLC.md](./FPLC.md).
 
-## React Production Skills
+## Local Development Setup
 
-*   **Performance Optimization**: Proficiency in reducing re-renders using `React.memo`, `useMemo`, and `useCallback`; implementing code splitting and lazy loading.
-*   **Advanced State Management**: Architecture and implementation of scalable state solutions using Redux Toolkit, Zustand, or the Context API.
-*   **Next.js Mastery**: Expert use of the App Router, Server Components, Data Fetching strategies (SSR, SSG, ISR), and Middleware.
-*   **Comprehensive Testing**: Ensuring code reliability with Vitest/Jest and React Testing Library for component testing, and Playwright or Cypress for E2E testing.
-*   **Production Deployment & CI/CD**: Optimizing build pipelines, containerizing applications with Docker, and deploying to platforms like Vercel, AWS, or Netlify.
-*   **Modern Frontend Tooling**: Advanced configuration of Vite, TypeScript for type safety, and Tailwind CSS for scalable styling systems.
+### Prerequisites
+- Docker & Docker Compose
+
+### Getting Started
+
+1. **Clone the repository**
+   ```bash
+   git clone <repo-url>
+   cd <project-dir>
+   ```
+
+2. **Initialize the Environment**
+   ```bash
+   # Build and start the containers
+   docker-compose up -d --build
+   ```
+
+3. **Backend Setup (Laravel)**
+   ```bash
+   docker-compose exec api composer install
+   docker-compose exec api php artisan key:generate
+   docker-compose exec api php artisan migrate
+   ```
+
+4. **Frontend Setup (React)**
+   ```bash
+   docker-compose exec client npm install
+   ```
+
+### Accessing the Application
+- **Frontend**: [http://localhost:5173](http://localhost:5173)
+- **Backend API**: [http://localhost:8000/api](http://localhost:8000/api)
+
+## Specialized Skill Sets
+
+### Laravel Specialist Skills
+- Advanced Eloquent & Service Container
+- Robust Queue Processing (Redis/SQS)
+- Test-Driven Development (Pest/PHPUnit)
+- Granular Security (Policies/Gates)
+
+### React Production Skills
+- High-Performance Optimization (Code Splitting, Memoization)
+- Scalable State Architecture (Zustand)
+- Modern Tooling (Vite, TypeScript)
+- E2E Testing (Playwright/Cypress)
