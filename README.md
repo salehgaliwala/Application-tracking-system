@@ -60,5 +60,5 @@ Detailed project lifecycle, architecture, and sprint plans can be found in [FPLC
 - E2E Testing (Playwright/Cypress)
 
 Need help
-Contact +91 9619984414
+Contact on whatsapp +91 9619984414
 Saleh G
