@@ -58,3 +58,7 @@ Detailed project lifecycle, architecture, and sprint plans can be found in [FPLC
 - Scalable State Architecture (Zustand)
 - Modern Tooling (Vite, TypeScript)
 - E2E Testing (Playwright/Cypress)
+
+Need help
+Contact +91 9619984414
+Saleh G
